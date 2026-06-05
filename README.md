@@ -34,3 +34,41 @@ plt.scatter(df["Attendance"],df["Average"]) plt.show()
 import numpy as np import pandas as pd import matplotlib.pyplot as plt from faker import Faker
 
 fake=Faker()
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d24c1999-e067-44b5-a3ed-05e599e442fc" />
+
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/fc4c4c9b-24ca-4a8c-bffa-6219ce3e70ef" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
